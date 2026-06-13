@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+
+  <title>Elias Donut's</title>
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.1.3/assets/owl.carousel.min.css"/>
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins|Raleway:400,600|Righteous&display=swap"rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="hero_area2">
+    <header class="header_section">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              Elias Donut's
+            </span>
+          </a>
+
+          <!-- <div class="navbar-collapse" id="">
+            <div class="d-none d-lg-flex ml-auto flex-column flex-lg-row align-items-center mt-3">
+              <form class="form-inline mb-3 mb-lg-0 ">
+                <button class="btn  my-sm-0 nav_search-btn" type="submit"></button>
+              </form>
+              <ul class="navbar-nav  mr-5">
+                <li class="nav-item mr-5">
+                  <a class="nav-link" href="service.html">
+                    <span>Login</span>
+                  </a>
+                </li>
+              </ul>
+            </div> -->
+
+            <div class="custom_menu-btn">
+              <button onclick="openNav()">
+                <span class="s-1"> </span>
+                <span class="s-2"> </span>
+                <span class="s-3"> </span>
+              </button>
+            </div>
+            <div id="myNav" class="overlay">
+              <div class="overlay-content">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="contactanos.html">Contactanos</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+  </div>
+  <section class="feature_section layout_padding">
+    <div class="container">
+      <h2 class="text-uppercase">Catálogo</h2>
+      <div class="filter_buttons">
+        <button class="filter_btn" onclick="filterProducts('all')">Todos</button>
+        <button class="filter_btn" onclick="filterProducts('tipo1')">Donut's</button>
+        <button class="filter_btn" onclick="filterProducts('tipo2')">Bebidas</button>
+        <button class="filter_btn" onclick="filterProducts('tipo3')">Detalles</button>
+      </div>
+    </div>
+  
+    <div class="container">
+      <div class="product_card-container layout_padding2-top" id="productContainer">
+        <div class="product_card tipo1">
+          <div class="product_img-container">
+            <a href="images/productos/proximamente.jpg" data-lightbox="productos" data-title="Producto 1">
+              <img src="images/productos/proximamente.jpg" alt="TECNOLOGIA" />
+            </a>
+          </div>
+          <h4>donut's</h4>
+          <p>precio x unidad y docena</p>
+        </div>
+        <div class="product_card tipo1">
+          <div class="product_img-container">
+            <a href="images/productos/proximamente.jpg" data-lightbox="productos" data-title="Producto 2">
+              <img src="images/productos/proximamente.jpg" alt="TECNOLOGIA" />
+            </a>
+          </div>
+          <h4>donut's</h4>
+          <p>precio x unidad y docena</p>
+        </div>
+        <div class="product_card tipo2">
+          <div class="product_img-container">
+            <a href="images/productos/proximamente.jpg" data-lightbox="productos" data-title="Producto 3">
+              <img src="images/productos/proximamente.jpg" alt="HOGAR" />
+            </a>
+          </div>
+          <h4>donut's</h4>
+          <p>precio x unidad y docena</p>
+        </div>
+        <div class="product_card tipo2">
+          <div class="product_img-container">
+            <a href="images/productos/proximamente.jpg" data-lightbox="productos" data-title="Producto 4">
+              <img src="images/productos/proximamente.jpg" alt="HOGAR" />
+            </a>
+          </div>
+          <h4>donut's</h4>
+          <p>precio x unidad y docena</p>
+        </div>
+        <div class="product_card tipo3">
+          <div class="product_img-container">
+            <a href="images/productos/proximamente.jpg" data-lightbox="productos" data-title="Producto 5">
+              <img src="images/productos/proximamente.jpg" alt="LIMPIEZA" />
+            </a>
+          </div>
+          <h4>donut's</h4>
+          <p>precio x unidad y docena</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="info_section layout_padding">
+    <div class="container info_content">
+      <div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="d-flex">
+              <h5>
+                Pedidos
+              </h5>
+            </div>
+            <div class="d-flex">
+              <ul>
+                <li>
+                  <a href="contactanos.html">
+                    Contáctanos
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center align-items-lg-baseline">
+        <div class="social-box">
+          <a href="https://www.facebook.com/KatzeBleu?locale=es_LA">
+            <img src="images/fb.png" alt="Facebook" />
+          </a>
+          <!-- <a href="">
+            <img src="images/linkedin1.png" alt="LinkedIn" />
+          </a>
+          <a href="">
+            <img src="images/instagram1.png" alt="Instagram" />
+          </a> -->
+        </div>
+        <!-- Sección donde estaba el boletín de noticias, ahora con el nombre 'CompraPez' -->
+        <div class="logo_container mt-5">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              Elias Donut's
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-fluid footer_section py-4">
+    <div class="row justify-content-center align-items-center">
+      <!-- Texto de Copyright -->
+      <div class="col-auto">
+        <p class="footer_text mb-2">© Elias Donut's - Todos los derechos reservados | Perú - 2025</p>
+      </div>
+    </div>
+  </section>
+
+   <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+   <script type="text/javascript" src="js/bootstrap.js"></script>
+   <script src="js/script.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+  <script>
+    function openNav() {
+      document.getElementById("myNav").classList.toggle("menu_width");
+      document
+        .querySelector(".custom_menu-btn")
+        .classList.toggle("menu_btn-style");
+    }
+  </script>
+</body>
+
+</html>
